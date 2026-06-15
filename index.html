@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>港深智造科技｜電腦周邊產品工廠與出口服務</title>
+    <title>暉鼎有限公司｜電腦周邊產品工廠與出口服務</title>
     <meta
       name="description"
-      content="深圳電腦周邊產品工廠與香港出口貿易公司官網，提供 OEM/ODM 生產、品質管控與全球出口服務。"
+      content="暉鼎有限公司（SUPERGOLD CORPORATION LIMITED）提供電腦周邊產品 OEM/ODM 製造、品質管控與香港出口貿易服務。"
     />
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -37,29 +37,43 @@
   </head>
   <body class="bg-slate-50 text-slate-800 antialiased">
     <header class="sticky top-0 z-50 border-b border-white/20 bg-white/90 shadow-sm backdrop-blur">
-      <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
-        <a href="#home" class="flex items-center gap-3">
-          <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-700 to-cyan-500 text-lg font-bold text-white shadow-lg shadow-blue-700/20">
-            GS
+      <nav class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-4 lg:px-8">
+        <a href="#home" class="flex min-w-0 items-center gap-3">
+          <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-700 to-cyan-500 text-lg font-bold text-white shadow-lg shadow-blue-700/20">
+            SG
           </span>
-          <span>
-            <span class="block text-lg font-bold tracking-tight text-slate-950">港深智造科技</span>
-            <span class="block text-xs font-medium uppercase tracking-[0.22em] text-slate-500">Factory & Export</span>
+          <span class="min-w-0">
+            <span class="block truncate text-lg font-bold tracking-tight text-slate-950" data-i18n="navCompany">暉鼎有限公司</span>
+            <span class="block truncate text-xs font-medium uppercase tracking-[0.18em] text-slate-500" data-i18n="navCompanySub">SUPERGOLD CORPORATION LIMITED</span>
           </span>
         </a>
 
         <div class="hidden items-center gap-8 text-sm font-semibold text-slate-600 md:flex">
-          <a href="#advantages" class="transition hover:text-blue-700">服務優勢</a>
-          <a href="#products" class="transition hover:text-blue-700">產品圖片</a>
-          <a href="#contact" class="transition hover:text-blue-700">聯絡我們</a>
+          <a href="#advantages" class="transition hover:text-blue-700" data-i18n="navAdvantages">服務優勢</a>
+          <a href="#products" class="transition hover:text-blue-700" data-i18n="navProducts">產品圖片</a>
+          <a href="#contact" class="transition hover:text-blue-700" data-i18n="navContact">聯絡我們</a>
         </div>
 
-        <a
-          href="#contact"
-          class="hidden rounded-full bg-slate-950 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-slate-900/15 transition hover:-translate-y-0.5 hover:bg-blue-700 md:inline-flex"
-        >
-          取得報價
-        </a>
+        <div class="flex shrink-0 items-center gap-3">
+          <button
+            type="button"
+            id="languageToggle"
+            class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2.5 text-xs font-black text-slate-700 shadow-sm transition hover:-translate-y-0.5 hover:border-blue-200 hover:text-blue-700 hover:shadow-lg"
+            aria-label="Switch language"
+          >
+            <span id="langZh" class="rounded-full bg-blue-700 px-2.5 py-1 text-white">繁中</span>
+            <span class="text-slate-300">/</span>
+            <span id="langEn" class="rounded-full px-2.5 py-1 text-slate-500">EN</span>
+          </button>
+
+          <a
+            href="#contact"
+            class="hidden rounded-full bg-slate-950 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-slate-900/15 transition hover:-translate-y-0.5 hover:bg-blue-700 md:inline-flex"
+            data-i18n="navCta"
+          >
+            取得報價
+          </a>
+        </div>
       </nav>
     </header>
 
@@ -69,6 +83,7 @@
           <img
             src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1800&q=85"
             alt="現代電腦周邊產品展示"
+            data-i18n-alt="heroBgAlt"
             class="h-full w-full object-cover opacity-35"
           />
           <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/90 to-blue-950/60"></div>
@@ -78,29 +93,37 @@
 
         <div class="mx-auto grid min-h-[760px] max-w-7xl items-center gap-12 px-6 py-24 lg:grid-cols-[1.05fr_0.95fr] lg:px-8">
           <div>
-            <p class="mb-5 inline-flex rounded-full border border-cyan-300/30 bg-cyan-300/10 px-4 py-2 text-sm font-semibold text-cyan-100">
-              深圳工廠生產 · 香港出口貿易 · 面向全球客戶
+            <p class="mb-5 inline-flex rounded-full border border-cyan-300/30 bg-cyan-300/10 px-4 py-2 text-sm font-semibold text-cyan-100" data-i18n="heroEyebrow">
+              深圳電腦周邊產品工廠 · 香港出口貿易公司 · 全球採購夥伴
             </p>
             <h1 class="max-w-4xl text-4xl font-black tracking-tight text-white sm:text-6xl lg:text-7xl">
-              專業電腦周邊產品
-              <span class="block bg-gradient-to-r from-cyan-200 via-white to-amber-200 bg-clip-text text-transparent">
-                OEM / ODM 製造與出口
+              <span data-i18n="heroTitle">暉鼎有限公司</span>
+              <span class="block bg-gradient-to-r from-cyan-200 via-white to-amber-200 bg-clip-text text-transparent" data-i18n="heroSubtitle">
+                電腦周邊 OEM / ODM 製造與出口
               </span>
             </h1>
-            <p class="mt-7 max-w-2xl text-lg leading-8 text-slate-300">
-              我們結合深圳成熟供應鏈與香港國際貿易優勢，為品牌商、批發商及跨境電商提供從產品開發、量產、品檢到出口文件的一站式服務。
+            <p class="mt-7 max-w-2xl text-lg leading-8 text-slate-300" data-i18n="heroDescription">
+              SUPERGOLD CORPORATION LIMITED 結合深圳成熟電子供應鏈與香港國際貿易優勢，為品牌商、批發商及跨境電商提供產品開發、量產、品檢與出口文件的一站式服務。
             </p>
+
+            <div class="mt-8 rounded-3xl border border-white/10 bg-white/10 p-5 text-sm leading-7 text-slate-200 backdrop-blur">
+              <p class="font-bold text-white" data-i18n="addressTitle">香港公司地址</p>
+              <p class="mt-2" data-i18n="addressZh">香港新界火炭山尾街31-35號華樂工業中心E座21樓52室</p>
+              <p class="mt-1 text-slate-400" data-i18n="addressEn">Flat 52, 21/F., Block E, Wah Lok Industrial Centre, 31-35 Shan Mei Street, Fo Tan, N.T., Hong Kong.</p>
+            </div>
 
             <div class="mt-10 flex flex-col gap-4 sm:flex-row">
               <a
                 href="#contact"
                 class="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-blue-600 to-cyan-500 px-8 py-4 text-base font-bold text-white shadow-2xl shadow-cyan-500/25 transition hover:-translate-y-1 hover:shadow-cyan-500/40"
+                data-i18n="heroPrimaryCta"
               >
                 立即聯絡業務團隊
               </a>
               <a
                 href="#products"
                 class="inline-flex items-center justify-center rounded-full border border-white/20 bg-white/10 px-8 py-4 text-base font-bold text-white backdrop-blur transition hover:-translate-y-1 hover:bg-white/20"
+                data-i18n="heroSecondaryCta"
               >
                 查看產品範例
               </a>
@@ -109,15 +132,15 @@
             <div class="mt-12 grid max-w-2xl grid-cols-3 gap-4 border-t border-white/10 pt-8 text-white">
               <div>
                 <p class="text-3xl font-black">12+</p>
-                <p class="mt-1 text-sm text-slate-400">年供應鏈經驗</p>
+                <p class="mt-1 text-sm text-slate-400" data-i18n="statExperience">年供應鏈經驗</p>
               </div>
               <div>
                 <p class="text-3xl font-black">30+</p>
-                <p class="mt-1 text-sm text-slate-400">出口市場</p>
+                <p class="mt-1 text-sm text-slate-400" data-i18n="statMarkets">出口市場</p>
               </div>
               <div>
                 <p class="text-3xl font-black">OEM</p>
-                <p class="mt-1 text-sm text-slate-400">客製化量產</p>
+                <p class="mt-1 text-sm text-slate-400" data-i18n="statCustom">客製化量產</p>
               </div>
             </div>
           </div>
@@ -128,12 +151,13 @@
               <img
                 src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=900&q=85"
                 alt="電腦鍵盤與滑鼠周邊產品"
+                data-i18n-alt="heroProductAlt"
                 class="h-[520px] w-full rounded-[1.5rem] object-cover"
               />
               <div class="absolute bottom-12 left-10 right-10 rounded-3xl border border-white/15 bg-slate-950/75 p-6 text-white shadow-xl backdrop-blur">
-                <p class="text-sm font-semibold uppercase tracking-[0.25em] text-cyan-200">Quality Control</p>
-                <p class="mt-2 text-2xl font-black">穩定品控，準時交付</p>
-                <p class="mt-2 text-sm leading-6 text-slate-300">從打樣、來料檢驗、產線抽檢到出貨報告，協助客戶降低採購風險。</p>
+                <p class="text-sm font-semibold uppercase tracking-[0.25em] text-cyan-200" data-i18n="heroCardKicker">Quality Control</p>
+                <p class="mt-2 text-2xl font-black" data-i18n="heroCardTitle">穩定品控，準時交付</p>
+                <p class="mt-2 text-sm leading-6 text-slate-300" data-i18n="heroCardBody">從打樣、來料檢驗、產線抽檢到出貨報告，協助客戶降低採購風險。</p>
               </div>
             </div>
           </div>
@@ -143,10 +167,10 @@
       <section id="advantages" class="bg-white py-24 sm:py-28">
         <div class="mx-auto max-w-7xl px-6 lg:px-8">
           <div class="mx-auto max-w-3xl text-center">
-            <p class="text-sm font-bold uppercase tracking-[0.28em] text-blue-700">Our Advantages</p>
-            <h2 class="mt-4 text-3xl font-black tracking-tight text-slate-950 sm:text-5xl">三大服務優勢</h2>
-            <p class="mt-6 text-lg leading-8 text-slate-600">
-              從深圳製造到香港出口，我們用清晰流程、專業溝通與可靠品控，協助客戶快速推出具競爭力的電腦周邊產品。
+            <p class="text-sm font-bold uppercase tracking-[0.28em] text-blue-700" data-i18n="advantagesKicker">Core Advantages</p>
+            <h2 class="mt-4 text-3xl font-black tracking-tight text-slate-950 sm:text-5xl" data-i18n="advantagesTitle">三大核心優勢</h2>
+            <p class="mt-6 text-lg leading-8 text-slate-600" data-i18n="advantagesIntro">
+              暉鼎有限公司以深圳製造資源與香港出口平台為基礎，用清晰流程、專業溝通與可靠品控，協助客戶快速推出具競爭力的電腦周邊產品。
             </p>
           </div>
 
@@ -155,8 +179,8 @@
               <div class="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-700 text-2xl text-white shadow-lg shadow-blue-700/25">
                 01
               </div>
-              <h3 class="text-2xl font-black text-slate-950">深圳供應鏈整合</h3>
-              <p class="mt-4 leading-7 text-slate-600">
+              <h3 class="text-2xl font-black text-slate-950" data-i18n="advantageOneTitle">深圳供應鏈整合</h3>
+              <p class="mt-4 leading-7 text-slate-600" data-i18n="advantageOneBody">
                 鄰近電子配件、模具、包材與組裝資源，能快速配合打樣、小批量試產與大貨生產需求。
               </p>
             </article>
@@ -165,8 +189,8 @@
               <div class="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-500 text-2xl text-white shadow-lg shadow-cyan-500/25">
                 02
               </div>
-              <h3 class="text-2xl font-black text-slate-950">香港出口貿易支援</h3>
-              <p class="mt-4 leading-7 text-slate-600">
+              <h3 class="text-2xl font-black text-slate-950" data-i18n="advantageTwoTitle">香港出口貿易支援</h3>
+              <p class="mt-4 leading-7 text-slate-600" data-i18n="advantageTwoBody">
                 提供英文商務溝通、出口文件、付款安排與物流協調，讓海外採購流程更順暢。
               </p>
             </article>
@@ -175,8 +199,8 @@
               <div class="mb-7 flex h-14 w-14 items-center justify-center rounded-2xl bg-amber-500 text-2xl text-white shadow-lg shadow-amber-500/25">
                 03
               </div>
-              <h3 class="text-2xl font-black text-slate-950">OEM / ODM 客製化</h3>
-              <p class="mt-4 leading-7 text-slate-600">
+              <h3 class="text-2xl font-black text-slate-950" data-i18n="advantageThreeTitle">OEM / ODM 客製化</h3>
+              <p class="mt-4 leading-7 text-slate-600" data-i18n="advantageThreeBody">
                 支援產品外觀、功能配置、品牌 Logo、包裝設計與測試標準，打造符合市場定位的產品方案。
               </p>
             </article>
@@ -188,13 +212,13 @@
         <div class="mx-auto max-w-7xl px-6 lg:px-8">
           <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <div class="max-w-2xl">
-              <p class="text-sm font-bold uppercase tracking-[0.28em] text-blue-700">Product Gallery</p>
-              <h2 class="mt-4 text-3xl font-black tracking-tight text-slate-950 sm:text-5xl">產品圖片牆</h2>
-              <p class="mt-5 text-lg leading-8 text-slate-600">
+              <p class="text-sm font-bold uppercase tracking-[0.28em] text-blue-700" data-i18n="productsKicker">Product Gallery</p>
+              <h2 class="mt-4 text-3xl font-black tracking-tight text-slate-950 sm:text-5xl" data-i18n="productsTitle">產品圖片牆</h2>
+              <p class="mt-5 text-lg leading-8 text-slate-600" data-i18n="productsIntro">
                 以下先以精美測試圖片展示版面效果，未來可替換為鍵盤、滑鼠、Hub、耳機、支架、電競周邊等實際產品照片。
               </p>
             </div>
-            <div class="rounded-full bg-white px-5 py-3 text-sm font-semibold text-slate-600 shadow-sm">
+            <div class="rounded-full bg-white px-5 py-3 text-sm font-semibold text-slate-600 shadow-sm" data-i18n="productsBadge">
               精選電腦周邊展示
             </div>
           </div>
@@ -204,54 +228,60 @@
               <img
                 src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=85"
                 alt="機械鍵盤產品測試圖"
+                data-i18n-alt="productKeyboardAlt"
                 class="h-72 w-full object-cover transition duration-500 group-hover:scale-105"
               />
-              <figcaption class="p-5 font-bold text-slate-950">機械鍵盤</figcaption>
+              <figcaption class="p-5 font-bold text-slate-950" data-i18n="productKeyboard">機械鍵盤</figcaption>
             </figure>
 
             <figure class="group overflow-hidden rounded-3xl bg-white shadow-sm">
               <img
                 src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=900&q=85"
                 alt="滑鼠產品測試圖"
+                data-i18n-alt="productMouseAlt"
                 class="h-72 w-full object-cover transition duration-500 group-hover:scale-105"
               />
-              <figcaption class="p-5 font-bold text-slate-950">高精度滑鼠</figcaption>
+              <figcaption class="p-5 font-bold text-slate-950" data-i18n="productMouse">高精度滑鼠</figcaption>
             </figure>
 
             <figure class="group overflow-hidden rounded-3xl bg-white shadow-sm sm:col-span-2">
               <img
                 src="https://images.unsplash.com/photo-1605773527852-c546a8584ea3?auto=format&fit=crop&w=1200&q=85"
                 alt="辦公桌面周邊產品測試圖"
+                data-i18n-alt="productDeskAlt"
                 class="h-72 w-full object-cover transition duration-500 group-hover:scale-105"
               />
-              <figcaption class="p-5 font-bold text-slate-950">桌面辦公周邊套裝</figcaption>
+              <figcaption class="p-5 font-bold text-slate-950" data-i18n="productDesk">桌面辦公周邊套裝</figcaption>
             </figure>
 
             <figure class="group overflow-hidden rounded-3xl bg-white shadow-sm sm:col-span-2">
               <img
                 src="https://images.unsplash.com/photo-1629429407759-01cd3d7cfb38?auto=format&fit=crop&w=1200&q=85"
                 alt="USB-C 集線器測試圖"
+                data-i18n-alt="productHubAlt"
                 class="h-72 w-full object-cover transition duration-500 group-hover:scale-105"
               />
-              <figcaption class="p-5 font-bold text-slate-950">USB-C Hub 與轉接器</figcaption>
+              <figcaption class="p-5 font-bold text-slate-950" data-i18n="productHub">USB-C Hub 與轉接器</figcaption>
             </figure>
 
             <figure class="group overflow-hidden rounded-3xl bg-white shadow-sm">
               <img
                 src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85"
                 alt="耳機產品測試圖"
+                data-i18n-alt="productAudioAlt"
                 class="h-72 w-full object-cover transition duration-500 group-hover:scale-105"
               />
-              <figcaption class="p-5 font-bold text-slate-950">耳機與音訊配件</figcaption>
+              <figcaption class="p-5 font-bold text-slate-950" data-i18n="productAudio">耳機與音訊配件</figcaption>
             </figure>
 
             <figure class="group overflow-hidden rounded-3xl bg-white shadow-sm">
               <img
                 src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=900&q=85"
                 alt="筆記型電腦配件測試圖"
+                data-i18n-alt="productLaptopAlt"
                 class="h-72 w-full object-cover transition duration-500 group-hover:scale-105"
               />
-              <figcaption class="p-5 font-bold text-slate-950">筆電支架與配件</figcaption>
+              <figcaption class="p-5 font-bold text-slate-950" data-i18n="productLaptop">筆電支架與配件</figcaption>
             </figure>
           </div>
         </div>
@@ -261,24 +291,24 @@
         <div class="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_top_left,_rgba(6,182,212,0.22),_transparent_34%),radial-gradient(circle_at_bottom_right,_rgba(29,78,216,0.28),_transparent_32%)]"></div>
         <div class="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-[0.95fr_1.05fr] lg:px-8">
           <div class="text-white">
-            <p class="text-sm font-bold uppercase tracking-[0.28em] text-cyan-200">Contact Us</p>
-            <h2 class="mt-4 text-3xl font-black tracking-tight sm:text-5xl">準備開始您的產品項目？</h2>
-            <p class="mt-6 text-lg leading-8 text-slate-300">
+            <p class="text-sm font-bold uppercase tracking-[0.28em] text-cyan-200" data-i18n="contactKicker">Contact Us</p>
+            <h2 class="mt-4 text-3xl font-black tracking-tight sm:text-5xl" data-i18n="contactTitle">準備開始您的產品項目？</h2>
+            <p class="mt-6 text-lg leading-8 text-slate-300" data-i18n="contactIntro">
               留下您的姓名與 Email，我們會與您討論產品類型、客製需求、目標市場與預估採購量。
             </p>
 
             <div class="mt-10 space-y-5 text-slate-300">
               <div class="flex gap-4">
                 <span class="mt-1 h-3 w-3 rounded-full bg-cyan-300"></span>
-                <p><strong class="text-white">深圳工廠：</strong>負責研發打樣、採購、生產與品質檢驗。</p>
+                <p data-i18n-html="contactPointOne"><strong class="text-white">深圳製造資源：</strong>負責研發打樣、採購、生產與品質檢驗。</p>
               </div>
               <div class="flex gap-4">
                 <span class="mt-1 h-3 w-3 rounded-full bg-blue-400"></span>
-                <p><strong class="text-white">香港公司：</strong>負責出口貿易、國際客戶服務與物流文件。</p>
+                <p data-i18n-html="contactPointTwo"><strong class="text-white">香港出口公司：</strong>暉鼎有限公司負責國際貿易、海外客戶服務與物流文件。</p>
               </div>
               <div class="flex gap-4">
                 <span class="mt-1 h-3 w-3 rounded-full bg-amber-300"></span>
-                <p><strong class="text-white">服務客戶：</strong>品牌商、批發商、禮品公司、跨境電商與採購代理。</p>
+                <p data-i18n-html="contactPointThree"><strong class="text-white">公司地址：</strong>香港新界火炭山尾街31-35號華樂工業中心E座21樓52室</p>
               </div>
             </div>
           </div>
@@ -286,24 +316,26 @@
           <form class="rounded-[2rem] border border-white/10 bg-white p-8 shadow-2xl shadow-black/30 sm:p-10" action="#" method="post">
             <div class="grid gap-6">
               <div>
-                <label for="name" class="block text-sm font-bold text-slate-700">您的名字</label>
+                <label for="name" class="block text-sm font-bold text-slate-700" data-i18n="formNameLabel">您的名字</label>
                 <input
                   id="name"
                   name="name"
                   type="text"
                   placeholder="例如：陳先生 / Ms. Lee"
+                  data-i18n-placeholder="formNamePlaceholder"
                   required
                   class="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4 text-slate-950 outline-none transition placeholder:text-slate-400 focus:border-blue-600 focus:bg-white focus:ring-4 focus:ring-blue-100"
                 />
               </div>
 
               <div>
-                <label for="email" class="block text-sm font-bold text-slate-700">Email</label>
+                <label for="email" class="block text-sm font-bold text-slate-700" data-i18n="formEmailLabel">Email</label>
                 <input
                   id="email"
                   name="email"
                   type="email"
                   placeholder="name@company.com"
+                  data-i18n-placeholder="formEmailPlaceholder"
                   required
                   class="mt-2 w-full rounded-2xl border border-slate-200 bg-slate-50 px-5 py-4 text-slate-950 outline-none transition placeholder:text-slate-400 focus:border-blue-600 focus:bg-white focus:ring-4 focus:ring-blue-100"
                 />
@@ -312,11 +344,12 @@
               <button
                 type="submit"
                 class="rounded-2xl bg-gradient-to-r from-blue-700 to-cyan-500 px-6 py-4 text-base font-black text-white shadow-xl shadow-blue-700/20 transition hover:-translate-y-0.5 hover:shadow-blue-700/30"
+                data-i18n="formSubmit"
               >
                 送出聯絡資料
               </button>
 
-              <p class="text-sm leading-6 text-slate-500">
+              <p class="text-sm leading-6 text-slate-500" data-i18n="formNote">
                 提示：此為靜態展示表單。如需正式接收客戶查詢，可再連接 Email、CRM 或網站後台系統。
               </p>
             </div>
@@ -326,7 +359,232 @@
     </main>
 
     <footer class="bg-slate-950 px-6 py-8 text-center text-sm text-slate-500">
-      <p>© 2026 港深智造科技｜Shenzhen Factory · Hong Kong Export Trading</p>
+      <p data-i18n="footerCompany">© 2026 暉鼎有限公司｜SUPERGOLD CORPORATION LIMITED</p>
+      <p class="mt-2" data-i18n="footerAddress">香港新界火炭山尾街31-35號華樂工業中心E座21樓52室</p>
     </footer>
+
+    <script>
+      const translations = {
+        zh: {
+          pageTitle: "暉鼎有限公司｜電腦周邊產品工廠與出口服務",
+          pageDescription:
+            "暉鼎有限公司（SUPERGOLD CORPORATION LIMITED）提供電腦周邊產品 OEM/ODM 製造、品質管控與香港出口貿易服務。",
+          navCompany: "暉鼎有限公司",
+          navCompanySub: "SUPERGOLD CORPORATION LIMITED",
+          navAdvantages: "服務優勢",
+          navProducts: "產品圖片",
+          navContact: "聯絡我們",
+          navCta: "取得報價",
+          heroBgAlt: "現代電腦周邊產品展示",
+          heroProductAlt: "電腦鍵盤與滑鼠周邊產品",
+          heroEyebrow: "深圳電腦周邊產品工廠 · 香港出口貿易公司 · 全球採購夥伴",
+          heroTitle: "暉鼎有限公司",
+          heroSubtitle: "電腦周邊 OEM / ODM 製造與出口",
+          heroDescription:
+            "SUPERGOLD CORPORATION LIMITED 結合深圳成熟電子供應鏈與香港國際貿易優勢，為品牌商、批發商及跨境電商提供產品開發、量產、品檢與出口文件的一站式服務。",
+          addressTitle: "香港公司地址",
+          addressZh: "香港新界火炭山尾街31-35號華樂工業中心E座21樓52室",
+          addressEn:
+            "Flat 52, 21/F., Block E, Wah Lok Industrial Centre, 31-35 Shan Mei Street, Fo Tan, N.T., Hong Kong.",
+          heroPrimaryCta: "立即聯絡業務團隊",
+          heroSecondaryCta: "查看產品範例",
+          statExperience: "年供應鏈經驗",
+          statMarkets: "出口市場",
+          statCustom: "客製化量產",
+          heroCardKicker: "Quality Control",
+          heroCardTitle: "穩定品控，準時交付",
+          heroCardBody: "從打樣、來料檢驗、產線抽檢到出貨報告，協助客戶降低採購風險。",
+          advantagesKicker: "Core Advantages",
+          advantagesTitle: "三大核心優勢",
+          advantagesIntro:
+            "暉鼎有限公司以深圳製造資源與香港出口平台為基礎，用清晰流程、專業溝通與可靠品控，協助客戶快速推出具競爭力的電腦周邊產品。",
+          advantageOneTitle: "深圳供應鏈整合",
+          advantageOneBody:
+            "鄰近電子配件、模具、包材與組裝資源，能快速配合打樣、小批量試產與大貨生產需求。",
+          advantageTwoTitle: "香港出口貿易支援",
+          advantageTwoBody:
+            "提供英文商務溝通、出口文件、付款安排與物流協調，讓海外採購流程更順暢。",
+          advantageThreeTitle: "OEM / ODM 客製化",
+          advantageThreeBody:
+            "支援產品外觀、功能配置、品牌 Logo、包裝設計與測試標準，打造符合市場定位的產品方案。",
+          productsKicker: "Product Gallery",
+          productsTitle: "產品圖片牆",
+          productsIntro:
+            "以下先以精美測試圖片展示版面效果，未來可替換為鍵盤、滑鼠、Hub、耳機、支架、電競周邊等實際產品照片。",
+          productsBadge: "精選電腦周邊展示",
+          productKeyboardAlt: "機械鍵盤產品測試圖",
+          productKeyboard: "機械鍵盤",
+          productMouseAlt: "滑鼠產品測試圖",
+          productMouse: "高精度滑鼠",
+          productDeskAlt: "辦公桌面周邊產品測試圖",
+          productDesk: "桌面辦公周邊套裝",
+          productHubAlt: "USB-C 集線器測試圖",
+          productHub: "USB-C Hub 與轉接器",
+          productAudioAlt: "耳機產品測試圖",
+          productAudio: "耳機與音訊配件",
+          productLaptopAlt: "筆記型電腦配件測試圖",
+          productLaptop: "筆電支架與配件",
+          contactKicker: "Contact Us",
+          contactTitle: "準備開始您的產品項目？",
+          contactIntro:
+            "留下您的姓名與 Email，我們會與您討論產品類型、客製需求、目標市場與預估採購量。",
+          contactPointOne:
+            '<strong class="text-white">深圳製造資源：</strong>負責研發打樣、採購、生產與品質檢驗。',
+          contactPointTwo:
+            '<strong class="text-white">香港出口公司：</strong>暉鼎有限公司負責國際貿易、海外客戶服務與物流文件。',
+          contactPointThree:
+            '<strong class="text-white">公司地址：</strong>香港新界火炭山尾街31-35號華樂工業中心E座21樓52室',
+          formNameLabel: "您的名字",
+          formNamePlaceholder: "例如：陳先生 / Ms. Lee",
+          formEmailLabel: "Email",
+          formEmailPlaceholder: "name@company.com",
+          formSubmit: "送出聯絡資料",
+          formNote:
+            "提示：此為靜態展示表單。如需正式接收客戶查詢，可再連接 Email、CRM 或網站後台系統。",
+          footerCompany: "© 2026 暉鼎有限公司｜SUPERGOLD CORPORATION LIMITED",
+          footerAddress: "香港新界火炭山尾街31-35號華樂工業中心E座21樓52室",
+        },
+        en: {
+          pageTitle:
+            "SUPERGOLD CORPORATION LIMITED | Computer Peripheral Manufacturing & Export",
+          pageDescription:
+            "SUPERGOLD CORPORATION LIMITED provides OEM/ODM manufacturing, quality control, and Hong Kong export trading services for computer peripheral products.",
+          navCompany: "SUPERGOLD CORPORATION LIMITED",
+          navCompanySub: "Computer Peripheral Manufacturing & Export",
+          navAdvantages: "Advantages",
+          navProducts: "Products",
+          navContact: "Contact",
+          navCta: "Get a Quote",
+          heroBgAlt: "Modern computer peripheral product display",
+          heroProductAlt: "Computer keyboard and mouse peripheral products",
+          heroEyebrow:
+            "Shenzhen computer peripheral factory · Hong Kong export trading company · Global sourcing partner",
+          heroTitle: "SUPERGOLD CORPORATION LIMITED",
+          heroSubtitle: "OEM / ODM Manufacturing & Export for Computer Peripherals",
+          heroDescription:
+            "SUPERGOLD CORPORATION LIMITED connects Shenzhen's mature electronics supply chain with Hong Kong's international trading platform, delivering one-stop product development, mass production, inspection, and export documentation support for brands, wholesalers, and cross-border e-commerce businesses.",
+          addressTitle: "Hong Kong Office Address",
+          addressZh: "暉鼎有限公司",
+          addressEn:
+            "Flat 52, 21/F., Block E, Wah Lok Industrial Centre, 31-35 Shan Mei Street, Fo Tan, N.T., Hong Kong.",
+          heroPrimaryCta: "Contact Our Sales Team",
+          heroSecondaryCta: "View Product Samples",
+          statExperience: "Years of supply chain experience",
+          statMarkets: "Export markets",
+          statCustom: "Customized production",
+          heroCardKicker: "Quality Control",
+          heroCardTitle: "Reliable QC, On-Time Delivery",
+          heroCardBody:
+            "From sampling and incoming material checks to in-line inspections and final shipment reports, we help customers reduce sourcing risk.",
+          advantagesKicker: "Core Advantages",
+          advantagesTitle: "Three Core Advantages",
+          advantagesIntro:
+            "Based on Shenzhen manufacturing resources and Hong Kong export capabilities, SUPERGOLD CORPORATION LIMITED helps customers launch competitive computer peripheral products with clear processes, professional communication, and dependable quality control.",
+          advantageOneTitle: "Integrated Shenzhen Supply Chain",
+          advantageOneBody:
+            "Close access to electronic components, tooling, packaging, and assembly resources supports fast sampling, pilot runs, and volume production.",
+          advantageTwoTitle: "Hong Kong Export Trading Support",
+          advantageTwoBody:
+            "We support English business communication, export documentation, payment coordination, and logistics follow-up for smoother overseas procurement.",
+          advantageThreeTitle: "OEM / ODM Customization",
+          advantageThreeBody:
+            "We support product appearance, functional configuration, brand logos, packaging design, and testing standards to match each market position.",
+          productsKicker: "Product Gallery",
+          productsTitle: "Product Gallery",
+          productsIntro:
+            "The gallery currently uses polished sample images to demonstrate the layout. They can be replaced with actual keyboards, mice, hubs, headsets, stands, gaming accessories, and other product photos.",
+          productsBadge: "Selected Computer Peripherals",
+          productKeyboardAlt: "Mechanical keyboard sample product image",
+          productKeyboard: "Mechanical Keyboards",
+          productMouseAlt: "Mouse sample product image",
+          productMouse: "High-Precision Mice",
+          productDeskAlt: "Office desktop peripheral sample image",
+          productDesk: "Desktop Office Peripheral Sets",
+          productHubAlt: "USB-C hub sample product image",
+          productHub: "USB-C Hubs & Adapters",
+          productAudioAlt: "Headphone sample product image",
+          productAudio: "Headsets & Audio Accessories",
+          productLaptopAlt: "Laptop accessory sample image",
+          productLaptop: "Laptop Stands & Accessories",
+          contactKicker: "Contact Us",
+          contactTitle: "Ready to Start Your Product Project?",
+          contactIntro:
+            "Leave your name and email. We will discuss your product category, customization needs, target market, and estimated order quantity.",
+          contactPointOne:
+            '<strong class="text-white">Shenzhen manufacturing resources:</strong> Product sampling, sourcing, production, and quality inspection support.',
+          contactPointTwo:
+            '<strong class="text-white">Hong Kong export company:</strong> SUPERGOLD CORPORATION LIMITED handles international trade, overseas customer service, and logistics documentation.',
+          contactPointThree:
+            '<strong class="text-white">Company address:</strong> Flat 52, 21/F., Block E, Wah Lok Industrial Centre, 31-35 Shan Mei Street, Fo Tan, N.T., Hong Kong.',
+          formNameLabel: "Your Name",
+          formNamePlaceholder: "e.g. Mr. Chan / Ms. Lee",
+          formEmailLabel: "Email",
+          formEmailPlaceholder: "name@company.com",
+          formSubmit: "Submit Contact Details",
+          formNote:
+            "Note: This is a static demo form. To receive real customer inquiries, it can be connected to email, a CRM, or a website backend.",
+          footerCompany: "© 2026 SUPERGOLD CORPORATION LIMITED",
+          footerAddress:
+            "Flat 52, 21/F., Block E, Wah Lok Industrial Centre, 31-35 Shan Mei Street, Fo Tan, N.T., Hong Kong.",
+        },
+      };
+
+      const languageToggle = document.getElementById("languageToggle");
+      const langZh = document.getElementById("langZh");
+      const langEn = document.getElementById("langEn");
+
+      function applyLanguage(language) {
+        const dictionary = translations[language];
+
+        document.documentElement.lang = language === "zh" ? "zh-Hant" : "en";
+        document.title = dictionary.pageTitle;
+        document
+          .querySelector('meta[name="description"]')
+          .setAttribute("content", dictionary.pageDescription);
+
+        document.querySelectorAll("[data-i18n]").forEach((element) => {
+          element.textContent = dictionary[element.dataset.i18n];
+        });
+
+        document.querySelectorAll("[data-i18n-html]").forEach((element) => {
+          element.innerHTML = dictionary[element.dataset.i18nHtml];
+        });
+
+        document.querySelectorAll("[data-i18n-placeholder]").forEach((element) => {
+          element.setAttribute(
+            "placeholder",
+            dictionary[element.dataset.i18nPlaceholder],
+          );
+        });
+
+        document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
+          element.setAttribute("alt", dictionary[element.dataset.i18nAlt]);
+        });
+
+        langZh.className =
+          language === "zh"
+            ? "rounded-full bg-blue-700 px-2.5 py-1 text-white"
+            : "rounded-full px-2.5 py-1 text-slate-500";
+        langEn.className =
+          language === "en"
+            ? "rounded-full bg-blue-700 px-2.5 py-1 text-white"
+            : "rounded-full px-2.5 py-1 text-slate-500";
+
+        languageToggle.setAttribute(
+          "aria-label",
+          language === "zh" ? "Switch to English" : "切換至繁體中文",
+        );
+        localStorage.setItem("supergold-language", language);
+      }
+
+      const savedLanguage = localStorage.getItem("supergold-language");
+      let currentLanguage = savedLanguage === "en" ? "en" : "zh";
+      applyLanguage(currentLanguage);
+
+      languageToggle.addEventListener("click", () => {
+        currentLanguage = currentLanguage === "zh" ? "en" : "zh";
+        applyLanguage(currentLanguage);
+      });
+    </script>
   </body>
 </html>
